@@ -1,7 +1,4 @@
-# Argon-Dash
-Management Software Powered by Laravel & Argon-dash
-
-## Installation
+## Install Instructions
 Begin by cloning the master branch
 
 `git clone https://github.com/epsiluneridani/argon-dash.git`
